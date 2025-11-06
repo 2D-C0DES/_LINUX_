@@ -1,6 +1,5 @@
-<<<<<<< HEAD
 # ================================
-# System / Editor / OS Files
+# System / OS / Editor Files
 # ================================
 *.swp
 *.swo
@@ -8,23 +7,25 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+*:[Zz]one.Identifier
+*:*:[Zz]one.Identifier
 
 # ================================
-# Compiled Object / Binary Files
+# Compiled / Binary / Object Files
 # ================================
 *.o
 *.out
-*.exe
 *.obj
 *.a
 *.so
 *.dll
 *.bin
 *.elf
+*.exe
 *.class
 
 # ================================
-# Backup / Logs / Temporary Files
+# Backup / Log / Temporary Files
 # ================================
 *.bak
 *.tmp
@@ -35,7 +36,7 @@ desktop.ini
 *.orig
 
 # ================================
-# Documents (not source code)
+# Documents (Non-Source)
 # ================================
 *.pdf
 *.doc
@@ -56,34 +57,10 @@ desktop.ini
 *.png
 *.jpg
 *.jpeg
-=======
-# --- Windows metadata ---
-*:[Zz]one.Identifier
-*:*:[Zz]one.Identifier
-
-# --- Compiled / binary files ---
-*.out
-*.o
-*.exe
-*.bin
-*.elf
-*.class
-*.so
-
-# --- Documents & media (if not source data) ---
-*.pdf
-*.txt
-*.csv
-*.log
-*.jpg
-*.jpeg
-*.png
->>>>>>> a452ea5 (Initial Commit)
 *.gif
 *.bmp
 *.svg
 *.ico
-<<<<<<< HEAD
 *.mp3
 *.mp4
 *.wav
@@ -130,27 +107,4 @@ obj/
 # ================================
 core
 core.*
-=======
-*.doc
-*.docx
-*.ppt
-*.pptx
-*.xls
-*.xlsx
-*.rtf
 
-# --- Temporary / cache / editor files ---
-*~
-*.swp
-*.swo
-*.tmp
-*.bak
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-build/
-dist/
-bin/
-obj/
->>>>>>> a452ea5 (Initial Commit)
