@@ -1,0 +1,156 @@
+<<<<<<< HEAD
+# ================================
+# System / Editor / OS Files
+# ================================
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+# Compiled Object / Binary Files
+# ================================
+*.o
+*.out
+*.exe
+*.obj
+*.a
+*.so
+*.dll
+*.bin
+*.elf
+*.class
+
+# ================================
+# Backup / Logs / Temporary Files
+# ================================
+*.bak
+*.tmp
+*.log
+*.pid
+*.seed
+*.old
+*.orig
+
+# ================================
+# Documents (not source code)
+# ================================
+*.pdf
+*.doc
+*.docx
+*.odt
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.csv
+*.txt
+*.rtf
+*.md
+
+# ================================
+# Media Files
+# ================================
+*.png
+*.jpg
+*.jpeg
+=======
+# --- Windows metadata ---
+*:[Zz]one.Identifier
+*:*:[Zz]one.Identifier
+
+# --- Compiled / binary files ---
+*.out
+*.o
+*.exe
+*.bin
+*.elf
+*.class
+*.so
+
+# --- Documents & media (if not source data) ---
+*.pdf
+*.txt
+*.csv
+*.log
+*.jpg
+*.jpeg
+*.png
+>>>>>>> a452ea5 (Initial Commit)
+*.gif
+*.bmp
+*.svg
+*.ico
+<<<<<<< HEAD
+*.mp3
+*.mp4
+*.wav
+*.avi
+*.mov
+*.mkv
+
+# ================================
+# Python / Shell / Cache Files
+# ================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+.env
+venv/
+*.egg-info/
+*.pytest_cache/
+.cache/
+*.sh~
+
+# ================================
+# IDE / Editor Specific
+# ================================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ================================
+# Build / Output Directories
+# ================================
+build/
+dist/
+target/
+out/
+bin/
+obj/
+
+# ================================
+# Core Dumps
+# ================================
+core
+core.*
+=======
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.rtf
+
+# --- Temporary / cache / editor files ---
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+build/
+dist/
+bin/
+obj/
+>>>>>>> a452ea5 (Initial Commit)
